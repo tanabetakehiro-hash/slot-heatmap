@@ -2,7 +2,6 @@
   "unit_no": "0870",
   "model_name_latest": "NEW Ｌラグナドール－⑤",
   "dates": [
-    "2026-09-30",
     "2026-10-01",
     "2026-10-02",
     "2026-10-03",
@@ -61,21 +60,10 @@
     "2026-11-26",
     "2026-11-27",
     "2026-11-28",
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
   ],
   "series": [
-    {
-      "date": "2026-09-30",
-      "unit_no": "0870",
-      "model_name": "Ｌモンスターハンターライズ",
-      "max_payout": 97,
-      "diff_medals": null,
-      "bb": 0,
-      "rb": 2,
-      "total_start": 0,
-      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120258&n=0870",
-      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120258&d=1"
-    },
     {
       "date": "2026-10-01",
       "unit_no": "0870",
@@ -783,7 +771,19 @@
       "total_start": 0,
       "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120405&n=0870",
       "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120405&d=1"
+    },
+    {
+      "date": "2026-11-30",
+      "unit_no": "0870",
+      "model_name": "NEW Ｌラグナドール－⑤",
+      "max_payout": 4038,
+      "diff_medals": null,
+      "bb": 0,
+      "rb": 20,
+      "total_start": 0,
+      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120405&n=0870",
+      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120405&d=1"
     }
   ],
-  "updated_at": "2026-11-28 22:17:32"
+  "updated_at": "2026-11-29 22:19:41"
 }
