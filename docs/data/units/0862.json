@@ -2,7 +2,6 @@
   "unit_no": "0862",
   "model_name_latest": "NEW Ｌゴジラ対エヴァンゲリオン２",
   "dates": [
-    "2026-10-01",
     "2026-10-02",
     "2026-10-03",
     "2026-10-04",
@@ -61,21 +60,10 @@
     "2026-11-27",
     "2026-11-28",
     "2026-11-29",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
   ],
   "series": [
-    {
-      "date": "2026-10-01",
-      "unit_no": "0862",
-      "model_name": "Ｌやじきた道中記参る！",
-      "max_payout": 1559,
-      "diff_medals": null,
-      "bb": 0,
-      "rb": 4,
-      "total_start": 0,
-      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120384&n=0862",
-      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120384&d=1"
-    },
     {
       "date": "2026-10-02",
       "unit_no": "0862",
@@ -783,7 +771,19 @@
       "total_start": 0,
       "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120407&n=0862",
       "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120407&d=1"
+    },
+    {
+      "date": "2026-12-01",
+      "unit_no": "0862",
+      "model_name": "NEW Ｌゴジラ対エヴァンゲリオン２",
+      "max_payout": 561,
+      "diff_medals": null,
+      "bb": 0,
+      "rb": 2,
+      "total_start": 0,
+      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120407&n=0862",
+      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120407&d=1"
     }
   ],
-  "updated_at": "2026-11-29 22:19:41"
+  "updated_at": "2026-12-01 05:22:27"
 }

@@ -1,42 +1,36 @@
 {
-  "target_date": "2026-12-01",
+  "target_date": "2026-12-02",
   "method": "moving_average",
   "window_days": 7,
-  "generated_at": "2026-11-29 22:19:41",
+  "generated_at": "2026-12-01 05:22:28",
   "top": [
     {
       "unit_no": "0852",
-      "pred_max_payout": 4678.1,
-      "based_on_days": 7,
-      "window_days": 7
-    },
-    {
-      "unit_no": "0847",
-      "pred_max_payout": 4242.4,
+      "pred_max_payout": 4677.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0861",
-      "pred_max_payout": 4108.9,
+      "pred_max_payout": 4489.1,
+      "based_on_days": 7,
+      "window_days": 7
+    },
+    {
+      "unit_no": "0847",
+      "pred_max_payout": 4229.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0816",
-      "pred_max_payout": 4105.1,
+      "pred_max_payout": 4107.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0850",
-      "pred_max_payout": 3954.7,
-      "based_on_days": 7,
-      "window_days": 7
-    },
-    {
-      "unit_no": "0857",
-      "pred_max_payout": 3498.6,
+      "pred_max_payout": 3954.3,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -47,20 +41,26 @@
       "window_days": 7
     },
     {
+      "unit_no": "0857",
+      "pred_max_payout": 3455.3,
+      "based_on_days": 7,
+      "window_days": 7
+    },
+    {
       "unit_no": "0546",
-      "pred_max_payout": 3317.7,
+      "pred_max_payout": 3398.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0579",
-      "pred_max_payout": 3283.1,
+      "pred_max_payout": 3347.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0802",
-      "pred_max_payout": 3258.0,
+      "pred_max_payout": 3259.0,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -72,7 +72,19 @@
     },
     {
       "unit_no": "0879",
-      "pred_max_payout": 3196.7,
+      "pred_max_payout": 3155.4,
+      "based_on_days": 7,
+      "window_days": 7
+    },
+    {
+      "unit_no": "0854",
+      "pred_max_payout": 3083.7,
+      "based_on_days": 7,
+      "window_days": 7
+    },
+    {
+      "unit_no": "0858",
+      "pred_max_payout": 3065.3,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -84,13 +96,13 @@
     },
     {
       "unit_no": "0552",
-      "pred_max_payout": 3001.7,
+      "pred_max_payout": 3002.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
-      "unit_no": "0854",
-      "pred_max_payout": 2987.4,
+      "unit_no": "0855",
+      "pred_max_payout": 2998.3,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -102,13 +114,19 @@
     },
     {
       "unit_no": "0909",
-      "pred_max_payout": 2954.1,
+      "pred_max_payout": 2954.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
-      "unit_no": "0818",
-      "pred_max_payout": 2929.6,
+      "unit_no": "0827",
+      "pred_max_payout": 2954.3,
+      "based_on_days": 7,
+      "window_days": 7
+    },
+    {
+      "unit_no": "0918",
+      "pred_max_payout": 2929.1,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -119,26 +137,20 @@
       "window_days": 7
     },
     {
+      "unit_no": "0818",
+      "pred_max_payout": 2914.4,
+      "based_on_days": 7,
+      "window_days": 7
+    },
+    {
       "unit_no": "0803",
-      "pred_max_payout": 2908.7,
-      "based_on_days": 7,
-      "window_days": 7
-    },
-    {
-      "unit_no": "0858",
-      "pred_max_payout": 2901.4,
-      "based_on_days": 7,
-      "window_days": 7
-    },
-    {
-      "unit_no": "0827",
-      "pred_max_payout": 2873.1,
+      "pred_max_payout": 2906.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0856",
-      "pred_max_payout": 2853.4,
+      "pred_max_payout": 2900.1,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -155,20 +167,8 @@
       "window_days": 7
     },
     {
-      "unit_no": "0855",
-      "pred_max_payout": 2816.3,
-      "based_on_days": 7,
-      "window_days": 7
-    },
-    {
       "unit_no": "0943",
       "pred_max_payout": 2808.3,
-      "based_on_days": 7,
-      "window_days": 7
-    },
-    {
-      "unit_no": "0918",
-      "pred_max_payout": 2797.3,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -191,20 +191,32 @@
       "window_days": 7
     },
     {
+      "unit_no": "0955",
+      "pred_max_payout": 2702.3,
+      "based_on_days": 7,
+      "window_days": 7
+    },
+    {
       "unit_no": "0848",
       "pred_max_payout": 2694.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
-      "unit_no": "0932",
-      "pred_max_payout": 2686.1,
+      "unit_no": "0819",
+      "pred_max_payout": 2689.1,
       "based_on_days": 7,
       "window_days": 7
     },
     {
-      "unit_no": "0849",
-      "pred_max_payout": 2680.0,
+      "unit_no": "0932",
+      "pred_max_payout": 2686.6,
+      "based_on_days": 7,
+      "window_days": 7
+    },
+    {
+      "unit_no": "0593",
+      "pred_max_payout": 2668.0,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -215,14 +227,8 @@
       "window_days": 7
     },
     {
-      "unit_no": "0812",
-      "pred_max_payout": 2661.7,
-      "based_on_days": 7,
-      "window_days": 7
-    },
-    {
-      "unit_no": "0955",
-      "pred_max_payout": 2658.6,
+      "unit_no": "0849",
+      "pred_max_payout": 2657.3,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -233,14 +239,26 @@
       "window_days": 7
     },
     {
+      "unit_no": "0812",
+      "pred_max_payout": 2641.6,
+      "based_on_days": 7,
+      "window_days": 7
+    },
+    {
       "unit_no": "0796",
       "pred_max_payout": 2613.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
-      "unit_no": "0593",
-      "pred_max_payout": 2583.9,
+      "unit_no": "0555",
+      "pred_max_payout": 2606.1,
+      "based_on_days": 7,
+      "window_days": 7
+    },
+    {
+      "unit_no": "0963",
+      "pred_max_payout": 2586.1,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -257,8 +275,14 @@
       "window_days": 7
     },
     {
-      "unit_no": "0963",
-      "pred_max_payout": 2504.9,
+      "unit_no": "0814",
+      "pred_max_payout": 2457.0,
+      "based_on_days": 7,
+      "window_days": 7
+    },
+    {
+      "unit_no": "1017",
+      "pred_max_payout": 2443.0,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -269,8 +293,8 @@
       "window_days": 7
     },
     {
-      "unit_no": "0819",
-      "pred_max_payout": 2426.0,
+      "unit_no": "0901",
+      "pred_max_payout": 2426.7,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -279,54 +303,30 @@
       "pred_max_payout": 2423.3,
       "based_on_days": 7,
       "window_days": 7
-    },
-    {
-      "unit_no": "0901",
-      "pred_max_payout": 2406.0,
-      "based_on_days": 7,
-      "window_days": 7
-    },
-    {
-      "unit_no": "0814",
-      "pred_max_payout": 2391.4,
-      "based_on_days": 7,
-      "window_days": 7
-    },
-    {
-      "unit_no": "0555",
-      "pred_max_payout": 2389.4,
-      "based_on_days": 7,
-      "window_days": 7
-    },
-    {
-      "unit_no": "0553",
-      "pred_max_payout": 2349.3,
-      "based_on_days": 7,
-      "window_days": 7
     }
   ],
   "all": [
     {
       "unit_no": "0307",
-      "pred_max_payout": 856.0,
+      "pred_max_payout": 887.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0308",
-      "pred_max_payout": 563.9,
+      "pred_max_payout": 567.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0309",
-      "pred_max_payout": 827.3,
+      "pred_max_payout": 829.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0310",
-      "pred_max_payout": 882.4,
+      "pred_max_payout": 1004.1,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -374,7 +374,7 @@
     },
     {
       "unit_no": "0318",
-      "pred_max_payout": 716.1,
+      "pred_max_payout": 715.7,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -404,7 +404,7 @@
     },
     {
       "unit_no": "0323",
-      "pred_max_payout": 408.7,
+      "pred_max_payout": 424.6,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -422,7 +422,7 @@
     },
     {
       "unit_no": "0326",
-      "pred_max_payout": 1773.4,
+      "pred_max_payout": 1771.7,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -458,13 +458,13 @@
     },
     {
       "unit_no": "0332",
-      "pred_max_payout": 719.4,
+      "pred_max_payout": 741.9,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0333",
-      "pred_max_payout": 1038.9,
+      "pred_max_payout": 1042.7,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -488,13 +488,13 @@
     },
     {
       "unit_no": "0337",
-      "pred_max_payout": 1081.3,
+      "pred_max_payout": 1127.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0338",
-      "pred_max_payout": 320.4,
+      "pred_max_payout": 321.6,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -524,61 +524,61 @@
     },
     {
       "unit_no": "0544",
-      "pred_max_payout": 1791.6,
+      "pred_max_payout": 1817.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0545",
-      "pred_max_payout": 2133.4,
+      "pred_max_payout": 2165.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0546",
-      "pred_max_payout": 3317.7,
+      "pred_max_payout": 3398.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0547",
-      "pred_max_payout": 1219.4,
+      "pred_max_payout": 1374.1,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0548",
-      "pred_max_payout": 2115.4,
+      "pred_max_payout": 2123.9,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0549",
-      "pred_max_payout": 1377.6,
+      "pred_max_payout": 1380.9,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0550",
-      "pred_max_payout": 1218.9,
+      "pred_max_payout": 1225.9,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0551",
-      "pred_max_payout": 2065.6,
+      "pred_max_payout": 2072.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0552",
-      "pred_max_payout": 3001.7,
+      "pred_max_payout": 3002.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0553",
-      "pred_max_payout": 2349.3,
+      "pred_max_payout": 2350.0,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -590,7 +590,7 @@
     },
     {
       "unit_no": "0555",
-      "pred_max_payout": 2389.4,
+      "pred_max_payout": 2606.1,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -602,25 +602,25 @@
     },
     {
       "unit_no": "0557",
-      "pred_max_payout": 1103.4,
+      "pred_max_payout": 1105.9,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0558",
-      "pred_max_payout": 1622.4,
+      "pred_max_payout": 1657.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0559",
-      "pred_max_payout": 2141.4,
+      "pred_max_payout": 2188.1,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0560",
-      "pred_max_payout": 1587.3,
+      "pred_max_payout": 1646.7,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -638,79 +638,79 @@
     },
     {
       "unit_no": "0563",
-      "pred_max_payout": 550.0,
+      "pred_max_payout": 556.1,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0564",
-      "pred_max_payout": 1352.7,
+      "pred_max_payout": 1331.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0565",
-      "pred_max_payout": 734.0,
+      "pred_max_payout": 796.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0566",
-      "pred_max_payout": 857.9,
+      "pred_max_payout": 882.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0567",
-      "pred_max_payout": 1451.3,
+      "pred_max_payout": 1480.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0568",
-      "pred_max_payout": 1160.4,
+      "pred_max_payout": 1166.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0569",
-      "pred_max_payout": 1306.6,
+      "pred_max_payout": 1342.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0570",
-      "pred_max_payout": 1808.4,
+      "pred_max_payout": 1837.9,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0571",
-      "pred_max_payout": 1810.6,
+      "pred_max_payout": 1813.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0572",
-      "pred_max_payout": 1136.7,
+      "pred_max_payout": 1142.9,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0573",
-      "pred_max_payout": 1334.4,
+      "pred_max_payout": 1364.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0574",
-      "pred_max_payout": 868.9,
+      "pred_max_payout": 874.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0575",
-      "pred_max_payout": 2095.0,
+      "pred_max_payout": 2163.6,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -722,19 +722,19 @@
     },
     {
       "unit_no": "0577",
-      "pred_max_payout": 1550.3,
+      "pred_max_payout": 1550.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0578",
-      "pred_max_payout": 1302.7,
+      "pred_max_payout": 1303.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0579",
-      "pred_max_payout": 3283.1,
+      "pred_max_payout": 3347.3,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -746,7 +746,7 @@
     },
     {
       "unit_no": "0581",
-      "pred_max_payout": 1584.1,
+      "pred_max_payout": 1597.1,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -758,7 +758,7 @@
     },
     {
       "unit_no": "0583",
-      "pred_max_payout": 1086.1,
+      "pred_max_payout": 1197.4,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -770,25 +770,25 @@
     },
     {
       "unit_no": "0585",
-      "pred_max_payout": 967.7,
+      "pred_max_payout": 1033.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0586",
-      "pred_max_payout": 2188.4,
+      "pred_max_payout": 2207.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0587",
-      "pred_max_payout": 911.1,
+      "pred_max_payout": 975.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0588",
-      "pred_max_payout": 1035.9,
+      "pred_max_payout": 1339.1,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -800,31 +800,31 @@
     },
     {
       "unit_no": "0590",
-      "pred_max_payout": 424.0,
+      "pred_max_payout": 428.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0591",
-      "pred_max_payout": 1408.1,
+      "pred_max_payout": 1445.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0592",
-      "pred_max_payout": 551.1,
+      "pred_max_payout": 592.9,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0593",
-      "pred_max_payout": 2583.9,
+      "pred_max_payout": 2668.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0594",
-      "pred_max_payout": 1116.4,
+      "pred_max_payout": 1117.1,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -854,7 +854,7 @@
     },
     {
       "unit_no": "0599",
-      "pred_max_payout": 1205.0,
+      "pred_max_payout": 1356.6,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -908,7 +908,7 @@
     },
     {
       "unit_no": "0608",
-      "pred_max_payout": 1346.3,
+      "pred_max_payout": 1417.6,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -926,67 +926,67 @@
     },
     {
       "unit_no": "0611",
-      "pred_max_payout": 692.9,
+      "pred_max_payout": 693.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0612",
-      "pred_max_payout": 885.7,
+      "pred_max_payout": 918.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0701",
-      "pred_max_payout": 1146.1,
+      "pred_max_payout": 1221.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0702",
-      "pred_max_payout": 795.7,
+      "pred_max_payout": 830.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0703",
-      "pred_max_payout": 1189.9,
+      "pred_max_payout": 1277.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0704",
-      "pred_max_payout": 1358.1,
+      "pred_max_payout": 1359.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0705",
-      "pred_max_payout": 795.7,
+      "pred_max_payout": 837.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0706",
-      "pred_max_payout": 1208.0,
+      "pred_max_payout": 1260.1,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0707",
-      "pred_max_payout": 1035.3,
+      "pred_max_payout": 1039.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0708",
-      "pred_max_payout": 1481.4,
+      "pred_max_payout": 1517.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0709",
-      "pred_max_payout": 686.4,
+      "pred_max_payout": 688.0,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -998,13 +998,13 @@
     },
     {
       "unit_no": "0711",
-      "pred_max_payout": 1313.3,
+      "pred_max_payout": 1435.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0712",
-      "pred_max_payout": 1411.6,
+      "pred_max_payout": 1466.7,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -1016,13 +1016,13 @@
     },
     {
       "unit_no": "0714",
-      "pred_max_payout": 988.6,
+      "pred_max_payout": 1060.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0715",
-      "pred_max_payout": 713.3,
+      "pred_max_payout": 727.7,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -1034,43 +1034,43 @@
     },
     {
       "unit_no": "0717",
-      "pred_max_payout": 529.4,
+      "pred_max_payout": 532.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0718",
-      "pred_max_payout": 1305.6,
+      "pred_max_payout": 1309.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0719",
-      "pred_max_payout": 859.1,
+      "pred_max_payout": 929.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0720",
-      "pred_max_payout": 602.7,
+      "pred_max_payout": 604.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0721",
-      "pred_max_payout": 1033.6,
+      "pred_max_payout": 1035.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0722",
-      "pred_max_payout": 666.4,
+      "pred_max_payout": 669.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0723",
-      "pred_max_payout": 779.1,
+      "pred_max_payout": 836.7,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -1082,7 +1082,7 @@
     },
     {
       "unit_no": "0725",
-      "pred_max_payout": 759.9,
+      "pred_max_payout": 837.6,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -1100,49 +1100,49 @@
     },
     {
       "unit_no": "0728",
-      "pred_max_payout": 858.6,
+      "pred_max_payout": 907.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0729",
-      "pred_max_payout": 880.3,
+      "pred_max_payout": 916.9,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0730",
-      "pred_max_payout": 1034.1,
+      "pred_max_payout": 1036.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0731",
-      "pred_max_payout": 920.0,
+      "pred_max_payout": 935.1,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0732",
-      "pred_max_payout": 651.0,
+      "pred_max_payout": 653.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0733",
-      "pred_max_payout": 1443.0,
+      "pred_max_payout": 1444.9,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0734",
-      "pred_max_payout": 724.0,
+      "pred_max_payout": 800.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0735",
-      "pred_max_payout": 799.6,
+      "pred_max_payout": 887.1,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -1154,25 +1154,25 @@
     },
     {
       "unit_no": "0737",
-      "pred_max_payout": 982.1,
+      "pred_max_payout": 1029.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0738",
-      "pred_max_payout": 740.3,
+      "pred_max_payout": 818.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0739",
-      "pred_max_payout": 538.1,
+      "pred_max_payout": 540.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0740",
-      "pred_max_payout": 796.0,
+      "pred_max_payout": 800.1,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -1184,31 +1184,31 @@
     },
     {
       "unit_no": "0742",
-      "pred_max_payout": 1140.3,
+      "pred_max_payout": 1289.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0743",
-      "pred_max_payout": 1610.9,
+      "pred_max_payout": 1696.9,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0744",
-      "pred_max_payout": 742.7,
+      "pred_max_payout": 744.1,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0745",
-      "pred_max_payout": 872.4,
+      "pred_max_payout": 874.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0746",
-      "pred_max_payout": 1421.9,
+      "pred_max_payout": 1507.9,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -1220,25 +1220,25 @@
     },
     {
       "unit_no": "0748",
-      "pred_max_payout": 622.4,
+      "pred_max_payout": 625.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0749",
-      "pred_max_payout": 797.0,
+      "pred_max_payout": 798.1,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0750",
-      "pred_max_payout": 1112.1,
+      "pred_max_payout": 1114.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0751",
-      "pred_max_payout": 939.9,
+      "pred_max_payout": 976.4,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -1250,55 +1250,55 @@
     },
     {
       "unit_no": "0753",
-      "pred_max_payout": 527.4,
+      "pred_max_payout": 564.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0754",
-      "pred_max_payout": 893.6,
+      "pred_max_payout": 894.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0755",
-      "pred_max_payout": 579.6,
+      "pred_max_payout": 593.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0756",
-      "pred_max_payout": 753.7,
+      "pred_max_payout": 756.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0757",
-      "pred_max_payout": 851.0,
+      "pred_max_payout": 866.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0758",
-      "pred_max_payout": 1403.7,
+      "pred_max_payout": 1361.1,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0759",
-      "pred_max_payout": 1124.7,
+      "pred_max_payout": 1202.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0760",
-      "pred_max_payout": 922.3,
+      "pred_max_payout": 956.9,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0761",
-      "pred_max_payout": 1060.3,
+      "pred_max_payout": 1146.3,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -1310,181 +1310,181 @@
     },
     {
       "unit_no": "0763",
-      "pred_max_payout": 888.4,
+      "pred_max_payout": 1031.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0764",
-      "pred_max_payout": 747.1,
+      "pred_max_payout": 782.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0765",
-      "pred_max_payout": 1310.9,
+      "pred_max_payout": 1327.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0766",
-      "pred_max_payout": 1330.6,
+      "pred_max_payout": 1497.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0767",
-      "pred_max_payout": 1257.9,
+      "pred_max_payout": 1348.1,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0768",
-      "pred_max_payout": 823.6,
+      "pred_max_payout": 859.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0769",
-      "pred_max_payout": 745.9,
+      "pred_max_payout": 748.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0770",
-      "pred_max_payout": 580.9,
+      "pred_max_payout": 680.9,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0771",
-      "pred_max_payout": 1041.6,
+      "pred_max_payout": 1155.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0772",
-      "pred_max_payout": 840.7,
+      "pred_max_payout": 855.1,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0773",
-      "pred_max_payout": 1020.0,
+      "pred_max_payout": 1224.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0774",
-      "pred_max_payout": 886.1,
+      "pred_max_payout": 1007.9,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0775",
-      "pred_max_payout": 1329.7,
+      "pred_max_payout": 1464.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0776",
-      "pred_max_payout": 1189.4,
+      "pred_max_payout": 1277.1,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0777",
-      "pred_max_payout": 1160.0,
+      "pred_max_payout": 1171.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0778",
-      "pred_max_payout": 1072.7,
+      "pred_max_payout": 1119.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0779",
-      "pred_max_payout": 862.9,
+      "pred_max_payout": 897.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0780",
-      "pred_max_payout": 1438.4,
+      "pred_max_payout": 1511.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0781",
-      "pred_max_payout": 621.7,
+      "pred_max_payout": 698.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0782",
-      "pred_max_payout": 958.6,
+      "pred_max_payout": 1113.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0783",
-      "pred_max_payout": 1526.6,
+      "pred_max_payout": 1526.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0784",
-      "pred_max_payout": 1040.9,
+      "pred_max_payout": 1133.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0785",
-      "pred_max_payout": 826.9,
+      "pred_max_payout": 839.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0786",
-      "pred_max_payout": 833.7,
+      "pred_max_payout": 1005.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0787",
-      "pred_max_payout": 954.9,
+      "pred_max_payout": 956.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0788",
-      "pred_max_payout": 1896.3,
+      "pred_max_payout": 1944.1,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0789",
-      "pred_max_payout": 943.7,
+      "pred_max_payout": 1000.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0790",
-      "pred_max_payout": 2021.0,
+      "pred_max_payout": 2016.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0791",
-      "pred_max_payout": 1434.1,
+      "pred_max_payout": 1485.1,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0792",
-      "pred_max_payout": 1067.4,
+      "pred_max_payout": 1065.3,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -1502,7 +1502,7 @@
     },
     {
       "unit_no": "0795",
-      "pred_max_payout": 2155.9,
+      "pred_max_payout": 2104.3,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -1532,31 +1532,31 @@
     },
     {
       "unit_no": "0800",
-      "pred_max_payout": 1995.1,
+      "pred_max_payout": 2044.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0801",
-      "pred_max_payout": 1463.0,
+      "pred_max_payout": 1517.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0802",
-      "pred_max_payout": 3258.0,
+      "pred_max_payout": 3259.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0803",
-      "pred_max_payout": 2908.7,
+      "pred_max_payout": 2906.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0804",
-      "pred_max_payout": 2243.7,
+      "pred_max_payout": 2247.6,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -1580,7 +1580,7 @@
     },
     {
       "unit_no": "0808",
-      "pred_max_payout": 1030.4,
+      "pred_max_payout": 1026.6,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -1592,19 +1592,19 @@
     },
     {
       "unit_no": "0810",
-      "pred_max_payout": 1726.3,
+      "pred_max_payout": 1776.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0811",
-      "pred_max_payout": 1795.9,
+      "pred_max_payout": 1895.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0812",
-      "pred_max_payout": 2661.7,
+      "pred_max_payout": 2641.6,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -1616,7 +1616,7 @@
     },
     {
       "unit_no": "0814",
-      "pred_max_payout": 2391.4,
+      "pred_max_payout": 2457.0,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -1628,25 +1628,25 @@
     },
     {
       "unit_no": "0816",
-      "pred_max_payout": 4105.1,
+      "pred_max_payout": 4107.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0817",
-      "pred_max_payout": 1536.9,
+      "pred_max_payout": 1539.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0818",
-      "pred_max_payout": 2929.6,
+      "pred_max_payout": 2914.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0819",
-      "pred_max_payout": 2426.0,
+      "pred_max_payout": 2689.1,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -1658,7 +1658,7 @@
     },
     {
       "unit_no": "0821",
-      "pred_max_payout": 1617.0,
+      "pred_max_payout": 1987.9,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -1670,43 +1670,43 @@
     },
     {
       "unit_no": "0823",
-      "pred_max_payout": 1142.1,
+      "pred_max_payout": 1880.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0824",
-      "pred_max_payout": 1862.6,
+      "pred_max_payout": 1838.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0825",
-      "pred_max_payout": 1428.0,
+      "pred_max_payout": 1445.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0826",
-      "pred_max_payout": 1792.3,
+      "pred_max_payout": 1846.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0827",
-      "pred_max_payout": 2873.1,
+      "pred_max_payout": 2954.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0828",
-      "pred_max_payout": 1873.7,
+      "pred_max_payout": 1975.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0829",
-      "pred_max_payout": 1896.1,
+      "pred_max_payout": 1955.9,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -1718,25 +1718,25 @@
     },
     {
       "unit_no": "0831",
-      "pred_max_payout": 1057.7,
+      "pred_max_payout": 1058.1,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0832",
-      "pred_max_payout": 778.0,
+      "pred_max_payout": 777.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0833",
-      "pred_max_payout": 758.7,
+      "pred_max_payout": 835.1,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0834",
-      "pred_max_payout": 1465.9,
+      "pred_max_payout": 1610.0,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -1772,13 +1772,13 @@
     },
     {
       "unit_no": "0840",
-      "pred_max_payout": 680.0,
+      "pred_max_payout": 845.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0841",
-      "pred_max_payout": 2130.1,
+      "pred_max_payout": 2139.1,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -1814,7 +1814,7 @@
     },
     {
       "unit_no": "0847",
-      "pred_max_payout": 4242.4,
+      "pred_max_payout": 4229.4,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -1826,25 +1826,25 @@
     },
     {
       "unit_no": "0849",
-      "pred_max_payout": 2680.0,
+      "pred_max_payout": 2657.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0850",
-      "pred_max_payout": 3954.7,
+      "pred_max_payout": 3954.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0851",
-      "pred_max_payout": 1686.3,
+      "pred_max_payout": 1737.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0852",
-      "pred_max_payout": 4678.1,
+      "pred_max_payout": 4677.7,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -1856,55 +1856,55 @@
     },
     {
       "unit_no": "0854",
-      "pred_max_payout": 2987.4,
+      "pred_max_payout": 3083.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0855",
-      "pred_max_payout": 2816.3,
+      "pred_max_payout": 2998.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0856",
-      "pred_max_payout": 2853.4,
+      "pred_max_payout": 2900.1,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0857",
-      "pred_max_payout": 3498.6,
+      "pred_max_payout": 3455.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0858",
-      "pred_max_payout": 2901.4,
+      "pred_max_payout": 3065.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0859",
-      "pred_max_payout": 2266.4,
+      "pred_max_payout": 2344.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0860",
-      "pred_max_payout": 2237.1,
+      "pred_max_payout": 2349.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0861",
-      "pred_max_payout": 4108.9,
+      "pred_max_payout": 4489.1,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0862",
-      "pred_max_payout": 1303.6,
+      "pred_max_payout": 1371.9,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -1922,7 +1922,7 @@
     },
     {
       "unit_no": "0865",
-      "pred_max_payout": 287.1,
+      "pred_max_payout": 287.6,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -1958,13 +1958,13 @@
     },
     {
       "unit_no": "0871",
-      "pred_max_payout": 2038.1,
+      "pred_max_payout": 2037.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0872",
-      "pred_max_payout": 2058.0,
+      "pred_max_payout": 2209.4,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -1994,7 +1994,7 @@
     },
     {
       "unit_no": "0877",
-      "pred_max_payout": 1263.3,
+      "pred_max_payout": 1438.1,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -2006,7 +2006,7 @@
     },
     {
       "unit_no": "0879",
-      "pred_max_payout": 3196.7,
+      "pred_max_payout": 3155.4,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -2078,13 +2078,13 @@
     },
     {
       "unit_no": "0891",
-      "pred_max_payout": 694.1,
+      "pred_max_payout": 704.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0892",
-      "pred_max_payout": 1722.1,
+      "pred_max_payout": 1721.7,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -2120,43 +2120,43 @@
     },
     {
       "unit_no": "0898",
-      "pred_max_payout": 481.1,
+      "pred_max_payout": 482.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0899",
-      "pred_max_payout": 789.1,
+      "pred_max_payout": 894.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0900",
-      "pred_max_payout": 700.1,
+      "pred_max_payout": 744.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0901",
-      "pred_max_payout": 2406.0,
+      "pred_max_payout": 2426.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0902",
-      "pred_max_payout": 1288.1,
+      "pred_max_payout": 1322.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0903",
-      "pred_max_payout": 1627.6,
+      "pred_max_payout": 1718.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0904",
-      "pred_max_payout": 1069.1,
+      "pred_max_payout": 1157.6,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -2186,7 +2186,7 @@
     },
     {
       "unit_no": "0909",
-      "pred_max_payout": 2954.1,
+      "pred_max_payout": 2954.6,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -2228,79 +2228,79 @@
     },
     {
       "unit_no": "0916",
-      "pred_max_payout": 1034.6,
+      "pred_max_payout": 1490.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0917",
-      "pred_max_payout": 1141.4,
+      "pred_max_payout": 1183.9,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0918",
-      "pred_max_payout": 2797.3,
+      "pred_max_payout": 2929.1,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0919",
-      "pred_max_payout": 737.9,
+      "pred_max_payout": 1069.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0920",
-      "pred_max_payout": 1459.7,
+      "pred_max_payout": 1636.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0921",
-      "pred_max_payout": 1367.6,
+      "pred_max_payout": 1498.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0922",
-      "pred_max_payout": 823.9,
+      "pred_max_payout": 909.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0923",
-      "pred_max_payout": 257.4,
+      "pred_max_payout": 288.1,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0924",
-      "pred_max_payout": 325.7,
+      "pred_max_payout": 369.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0925",
-      "pred_max_payout": 555.9,
+      "pred_max_payout": 583.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0926",
-      "pred_max_payout": 589.3,
+      "pred_max_payout": 611.9,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0927",
-      "pred_max_payout": 1103.0,
+      "pred_max_payout": 1113.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0928",
-      "pred_max_payout": 1103.3,
+      "pred_max_payout": 1132.4,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -2312,19 +2312,19 @@
     },
     {
       "unit_no": "0930",
-      "pred_max_payout": 1754.7,
+      "pred_max_payout": 1849.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0931",
-      "pred_max_payout": 792.3,
+      "pred_max_payout": 814.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0932",
-      "pred_max_payout": 2686.1,
+      "pred_max_payout": 2686.6,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -2336,19 +2336,19 @@
     },
     {
       "unit_no": "0934",
-      "pred_max_payout": 1398.9,
+      "pred_max_payout": 1382.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0935",
-      "pred_max_payout": 1755.1,
+      "pred_max_payout": 1754.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0936",
-      "pred_max_payout": 1878.9,
+      "pred_max_payout": 1883.6,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -2360,19 +2360,19 @@
     },
     {
       "unit_no": "0938",
-      "pred_max_payout": 379.3,
+      "pred_max_payout": 486.9,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0939",
-      "pred_max_payout": 248.0,
+      "pred_max_payout": 245.9,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0940",
-      "pred_max_payout": 1664.6,
+      "pred_max_payout": 1711.7,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -2408,7 +2408,7 @@
     },
     {
       "unit_no": "0946",
-      "pred_max_payout": 1772.9,
+      "pred_max_payout": 2255.4,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -2426,19 +2426,19 @@
     },
     {
       "unit_no": "0949",
-      "pred_max_payout": 841.3,
+      "pred_max_payout": 939.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0950",
-      "pred_max_payout": 1182.3,
+      "pred_max_payout": 1164.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0951",
-      "pred_max_payout": 725.0,
+      "pred_max_payout": 828.3,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -2450,19 +2450,19 @@
     },
     {
       "unit_no": "0953",
-      "pred_max_payout": 740.3,
+      "pred_max_payout": 741.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0954",
-      "pred_max_payout": 470.1,
+      "pred_max_payout": 540.1,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0955",
-      "pred_max_payout": 2658.6,
+      "pred_max_payout": 2702.3,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -2480,37 +2480,37 @@
     },
     {
       "unit_no": "0958",
-      "pred_max_payout": 1976.6,
+      "pred_max_payout": 2183.1,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0959",
-      "pred_max_payout": 1342.1,
+      "pred_max_payout": 1344.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0960",
-      "pred_max_payout": 808.9,
+      "pred_max_payout": 760.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0961",
-      "pred_max_payout": 1109.7,
+      "pred_max_payout": 1106.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0962",
-      "pred_max_payout": 620.9,
+      "pred_max_payout": 621.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0963",
-      "pred_max_payout": 2504.9,
+      "pred_max_payout": 2586.1,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -2522,7 +2522,7 @@
     },
     {
       "unit_no": "0965",
-      "pred_max_payout": 1295.1,
+      "pred_max_payout": 1347.4,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -2534,49 +2534,49 @@
     },
     {
       "unit_no": "0967",
-      "pred_max_payout": 1649.4,
+      "pred_max_payout": 1650.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0968",
-      "pred_max_payout": 1338.4,
+      "pred_max_payout": 1339.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0969",
-      "pred_max_payout": 895.9,
+      "pred_max_payout": 896.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0970",
-      "pred_max_payout": 997.7,
+      "pred_max_payout": 998.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0971",
-      "pred_max_payout": 942.7,
+      "pred_max_payout": 961.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0972",
-      "pred_max_payout": 1066.4,
+      "pred_max_payout": 1065.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0973",
-      "pred_max_payout": 757.9,
+      "pred_max_payout": 900.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0974",
-      "pred_max_payout": 912.3,
+      "pred_max_payout": 913.1,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -2588,49 +2588,49 @@
     },
     {
       "unit_no": "0976",
-      "pred_max_payout": 1610.1,
+      "pred_max_payout": 1952.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0977",
-      "pred_max_payout": 1409.9,
+      "pred_max_payout": 1410.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0978",
-      "pred_max_payout": 1407.7,
+      "pred_max_payout": 1508.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0979",
-      "pred_max_payout": 1147.6,
+      "pred_max_payout": 1148.9,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0980",
-      "pred_max_payout": 1020.7,
+      "pred_max_payout": 1021.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0981",
-      "pred_max_payout": 1446.4,
+      "pred_max_payout": 1447.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0982",
-      "pred_max_payout": 1843.7,
+      "pred_max_payout": 1844.6,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0983",
-      "pred_max_payout": 823.4,
+      "pred_max_payout": 1328.4,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -2648,7 +2648,7 @@
     },
     {
       "unit_no": "0986",
-      "pred_max_payout": 656.1,
+      "pred_max_payout": 684.4,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -2660,7 +2660,7 @@
     },
     {
       "unit_no": "0988",
-      "pred_max_payout": 1379.4,
+      "pred_max_payout": 1381.1,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -2672,7 +2672,7 @@
     },
     {
       "unit_no": "0990",
-      "pred_max_payout": 1161.3,
+      "pred_max_payout": 1163.0,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -2714,13 +2714,13 @@
     },
     {
       "unit_no": "0997",
-      "pred_max_payout": 1509.1,
+      "pred_max_payout": 1542.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "0998",
-      "pred_max_payout": 1077.9,
+      "pred_max_payout": 1089.7,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -2732,43 +2732,43 @@
     },
     {
       "unit_no": "1000",
-      "pred_max_payout": 1237.9,
+      "pred_max_payout": 1238.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "1001",
-      "pred_max_payout": 1067.0,
+      "pred_max_payout": 1161.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "1002",
-      "pred_max_payout": 1122.7,
+      "pred_max_payout": 1225.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "1003",
-      "pred_max_payout": 1207.4,
+      "pred_max_payout": 1193.9,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "1004",
-      "pred_max_payout": 1192.1,
+      "pred_max_payout": 1206.1,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "1005",
-      "pred_max_payout": 936.0,
+      "pred_max_payout": 936.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "1006",
-      "pred_max_payout": 1270.1,
+      "pred_max_payout": 1285.3,
       "based_on_days": 7,
       "window_days": 7
     },
@@ -2780,67 +2780,67 @@
     },
     {
       "unit_no": "1008",
-      "pred_max_payout": 1480.4,
+      "pred_max_payout": 1585.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "1009",
-      "pred_max_payout": 1031.0,
+      "pred_max_payout": 1031.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "1010",
-      "pred_max_payout": 800.4,
+      "pred_max_payout": 828.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "1011",
-      "pred_max_payout": 1474.9,
+      "pred_max_payout": 1475.3,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "1012",
-      "pred_max_payout": 2139.6,
+      "pred_max_payout": 2123.9,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "1013",
-      "pred_max_payout": 1278.4,
+      "pred_max_payout": 1278.9,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "1014",
-      "pred_max_payout": 1152.7,
+      "pred_max_payout": 1534.7,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "1015",
-      "pred_max_payout": 1514.0,
+      "pred_max_payout": 1514.4,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "1016",
-      "pred_max_payout": 2017.1,
+      "pred_max_payout": 1912.9,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "1017",
-      "pred_max_payout": 2151.4,
+      "pred_max_payout": 2443.0,
       "based_on_days": 7,
       "window_days": 7
     },
     {
       "unit_no": "1018",
-      "pred_max_payout": 1576.7,
+      "pred_max_payout": 1946.1,
       "based_on_days": 7,
       "window_days": 7
     }
