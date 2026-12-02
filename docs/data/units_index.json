@@ -1,5 +1,5 @@
 {
-  "latest_date": "2026-12-01",
+  "latest_date": "2026-12-02",
   "units": [
     {
       "unit_no": "0307",
@@ -919,23 +919,23 @@
     },
     {
       "unit_no": "0825",
-      "model_name": "NEW Ｌ聖闘士星矢　黄金十二宮"
+      "model_name": "Ｌ聖闘士星矢　黄金十二宮"
     },
     {
       "unit_no": "0826",
-      "model_name": "NEW Ｌ聖闘士星矢　黄金十二宮"
+      "model_name": "Ｌ聖闘士星矢　黄金十二宮"
     },
     {
       "unit_no": "0827",
-      "model_name": "NEW Ｌ聖闘士星矢　黄金十二宮"
+      "model_name": "Ｌ聖闘士星矢　黄金十二宮"
     },
     {
       "unit_no": "0828",
-      "model_name": "NEW Ｌ聖闘士星矢　黄金十二宮"
+      "model_name": "Ｌ聖闘士星矢　黄金十二宮"
     },
     {
       "unit_no": "0829",
-      "model_name": "NEW Ｌ聖闘士星矢　黄金十二宮"
+      "model_name": "Ｌ聖闘士星矢　黄金十二宮"
     },
     {
       "unit_no": "0830",
@@ -1051,23 +1051,23 @@
     },
     {
       "unit_no": "0858",
-      "model_name": "NEW Ｌゴジラ対エヴァンゲリオン２"
+      "model_name": "Ｌゴジラ対エヴァンゲリオン２"
     },
     {
       "unit_no": "0859",
-      "model_name": "NEW Ｌゴジラ対エヴァンゲリオン２"
+      "model_name": "Ｌゴジラ対エヴァンゲリオン２"
     },
     {
       "unit_no": "0860",
-      "model_name": "NEW Ｌゴジラ対エヴァンゲリオン２"
+      "model_name": "Ｌゴジラ対エヴァンゲリオン２"
     },
     {
       "unit_no": "0861",
-      "model_name": "NEW Ｌゴジラ対エヴァンゲリオン２"
+      "model_name": "Ｌゴジラ対エヴァンゲリオン２"
     },
     {
       "unit_no": "0862",
-      "model_name": "NEW Ｌゴジラ対エヴァンゲリオン２"
+      "model_name": "Ｌゴジラ対エヴァンゲリオン２"
     },
     {
       "unit_no": "0863",
@@ -1087,19 +1087,19 @@
     },
     {
       "unit_no": "0867",
-      "model_name": "NEW Ｌラグナドール－⑤"
+      "model_name": "Ｌラグナドール－⑤"
     },
     {
       "unit_no": "0868",
-      "model_name": "NEW Ｌラグナドール－⑤"
+      "model_name": "Ｌラグナドール－⑤"
     },
     {
       "unit_no": "0869",
-      "model_name": "NEW Ｌラグナドール－⑤"
+      "model_name": "Ｌラグナドール－⑤"
     },
     {
       "unit_no": "0870",
-      "model_name": "NEW Ｌラグナドール－⑤"
+      "model_name": "Ｌラグナドール－⑤"
     },
     {
       "unit_no": "0871",
@@ -1135,19 +1135,19 @@
     },
     {
       "unit_no": "0879",
-      "model_name": "NEW Ｌガンゲイル・オンライン－⑤"
+      "model_name": "Ｌガンゲイル・オンライン－⑤"
     },
     {
       "unit_no": "0880",
-      "model_name": "NEW Ｌガンゲイル・オンライン－⑤"
+      "model_name": "Ｌガンゲイル・オンライン－⑤"
     },
     {
       "unit_no": "0881",
-      "model_name": "NEW Ｌガンゲイル・オンライン－⑤"
+      "model_name": "Ｌガンゲイル・オンライン－⑤"
     },
     {
       "unit_no": "0882",
-      "model_name": "NEW Ｌガンゲイル・オンライン－⑤"
+      "model_name": "Ｌガンゲイル・オンライン－⑤"
     },
     {
       "unit_no": "0883",
@@ -1451,7 +1451,7 @@
     },
     {
       "unit_no": "0958",
-      "model_name": "NEW Ｌ牙狼　闇を照らす者－Ｖ"
+      "model_name": "Ｌ牙狼　闇を照らす者－Ｖ"
     },
     {
       "unit_no": "0959",
@@ -1471,7 +1471,7 @@
     },
     {
       "unit_no": "0963",
-      "model_name": "NEW Ｌ　Ｖｉｖｙ－Ｖ"
+      "model_name": "Ｌ　Ｖｉｖｙ－Ｖ"
     },
     {
       "unit_no": "0964",
@@ -1694,5 +1694,5 @@
       "model_name": "沖ドキ！ＧＯＬＤ－３０"
     }
   ],
-  "updated_at": "2026-12-01 05:22:27"
+  "updated_at": "2026-12-02 13:01:02"
 }
