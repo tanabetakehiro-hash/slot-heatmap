@@ -2,7 +2,6 @@
   "unit_no": "0918",
   "model_name_latest": "Ｌワールドダイスター",
   "dates": [
-    "2026-10-04",
     "2026-10-05",
     "2026-10-06",
     "2026-10-07",
@@ -61,21 +60,10 @@
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
   ],
   "series": [
-    {
-      "date": "2026-10-04",
-      "unit_no": "0918",
-      "model_name": "Ｌワールドダイスター",
-      "max_payout": 4981,
-      "diff_medals": null,
-      "bb": 0,
-      "rb": 36,
-      "total_start": 0,
-      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120379&n=0918",
-      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120379&d=1"
-    },
     {
       "date": "2026-10-05",
       "unit_no": "0918",
@@ -783,7 +771,19 @@
       "total_start": 0,
       "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120379&n=0918",
       "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120379&d=1"
+    },
+    {
+      "date": "2026-12-05",
+      "unit_no": "0918",
+      "model_name": "Ｌワールドダイスター",
+      "max_payout": 712,
+      "diff_medals": null,
+      "bb": 0,
+      "rb": 17,
+      "total_start": 0,
+      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120379&n=0918",
+      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120379&d=1"
     }
   ],
-  "updated_at": "2026-12-03 17:06:08"
+  "updated_at": "2026-12-04 22:43:08"
 }
