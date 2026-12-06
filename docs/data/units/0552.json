@@ -2,7 +2,6 @@
   "unit_no": "0552",
   "model_name_latest": "Ｌ東京喰種",
   "dates": [
-    "2026-10-06",
     "2026-10-07",
     "2026-10-09",
     "2026-10-10",
@@ -61,21 +60,10 @@
     "2026-12-02",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
   ],
   "series": [
-    {
-      "date": "2026-10-06",
-      "unit_no": "0552",
-      "model_name": "Ｌ東京喰種",
-      "max_payout": 194,
-      "diff_medals": null,
-      "bb": 0,
-      "rb": 1,
-      "total_start": 0,
-      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120279&n=0552",
-      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120279&d=1"
-    },
     {
       "date": "2026-10-07",
       "unit_no": "0552",
@@ -783,7 +771,19 @@
       "total_start": 0,
       "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120279&n=0552",
       "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120279&d=1"
+    },
+    {
+      "date": "2026-12-07",
+      "unit_no": "0552",
+      "model_name": "Ｌ東京喰種",
+      "max_payout": 3904,
+      "diff_medals": null,
+      "bb": 0,
+      "rb": 12,
+      "total_start": 0,
+      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120279&n=0552",
+      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120279&d=1"
     }
   ],
-  "updated_at": "2026-12-05 22:30:46"
+  "updated_at": "2026-12-06 22:34:22"
 }
