@@ -2,7 +2,6 @@
   "unit_no": "0915",
   "model_name_latest": "Ｌ戦国コレクション６－⑤",
   "dates": [
-    "2026-10-10",
     "2026-10-11",
     "2026-10-12",
     "2026-10-13",
@@ -61,21 +60,10 @@
     "2026-12-06",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
   ],
   "series": [
-    {
-      "date": "2026-10-10",
-      "unit_no": "0915",
-      "model_name": "Ｌ戦国コレクション６－⑤",
-      "max_payout": 0,
-      "diff_medals": null,
-      "bb": 0,
-      "rb": 0,
-      "total_start": 0,
-      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120376&n=0915",
-      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120376&d=1"
-    },
     {
       "date": "2026-10-11",
       "unit_no": "0915",
@@ -783,7 +771,19 @@
       "total_start": 0,
       "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120376&n=0915",
       "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120376&d=1"
+    },
+    {
+      "date": "2026-12-10",
+      "unit_no": "0915",
+      "model_name": "Ｌ戦国コレクション６－⑤",
+      "max_payout": 0,
+      "diff_medals": null,
+      "bb": 0,
+      "rb": 0,
+      "total_start": 0,
+      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120376&n=0915",
+      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120376&d=1"
     }
   ],
-  "updated_at": "2026-12-09 01:24:17"
+  "updated_at": "2026-12-10 05:41:03"
 }

@@ -259,13 +259,14 @@
     "2026-12-06",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
   ],
-  "latest_date": "2026-12-09",
+  "latest_date": "2026-12-10",
   "daily_path_format": "data/daily/{date}.json",
   "history_path": "data/history.json",
   "prediction_path": "data/prediction_next.json",
   "units_path_format": "data/units/{unit}.json",
   "units_index_path": "data/units_index.json",
-  "updated_at": "2026-12-09 01:24:17"
+  "updated_at": "2026-12-10 05:41:03"
 }
