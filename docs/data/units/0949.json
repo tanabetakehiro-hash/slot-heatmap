@@ -2,7 +2,6 @@
   "unit_no": "0949",
   "model_name_latest": "Ｌ転生王女と天才令嬢－Ｖ",
   "dates": [
-    "2026-10-14",
     "2026-10-15",
     "2026-10-16",
     "2026-10-17",
@@ -61,21 +60,10 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14"
   ],
   "series": [
-    {
-      "date": "2026-10-14",
-      "unit_no": "0949",
-      "model_name": "NEW Ｌ転生王女と天才令嬢－Ｖ",
-      "max_payout": 2221,
-      "diff_medals": null,
-      "bb": 43,
-      "rb": 17,
-      "total_start": 0,
-      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120398&n=0949",
-      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120398&d=1"
-    },
     {
       "date": "2026-10-15",
       "unit_no": "0949",
@@ -783,7 +771,19 @@
       "total_start": 0,
       "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120398&n=0949",
       "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120398&d=1"
+    },
+    {
+      "date": "2026-12-14",
+      "unit_no": "0949",
+      "model_name": "Ｌ転生王女と天才令嬢－Ｖ",
+      "max_payout": 719,
+      "diff_medals": null,
+      "bb": 8,
+      "rb": 3,
+      "total_start": 0,
+      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120398&n=0949",
+      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120398&d=1"
     }
   ],
-  "updated_at": "2026-12-13 06:17:02"
+  "updated_at": "2026-12-14 05:37:21"
 }
