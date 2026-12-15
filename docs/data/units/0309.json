@@ -2,7 +2,6 @@
   "unit_no": "0309",
   "model_name_latest": "Ｌハナビ",
   "dates": [
-    "2026-10-15",
     "2026-10-16",
     "2026-10-17",
     "2026-10-18",
@@ -61,21 +60,10 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
   ],
   "series": [
-    {
-      "date": "2026-10-15",
-      "unit_no": "0309",
-      "model_name": "Ｌハナビ",
-      "max_payout": 489,
-      "diff_medals": null,
-      "bb": 4,
-      "rb": 7,
-      "total_start": 0,
-      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120351&n=0309",
-      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120351&d=1"
-    },
     {
       "date": "2026-10-16",
       "unit_no": "0309",
@@ -783,7 +771,19 @@
       "total_start": 0,
       "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120351&n=0309",
       "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120351&d=1"
+    },
+    {
+      "date": "2026-12-15",
+      "unit_no": "0309",
+      "model_name": "Ｌハナビ",
+      "max_payout": 249,
+      "diff_medals": null,
+      "bb": 1,
+      "rb": 3,
+      "total_start": 0,
+      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120351&n=0309",
+      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120351&d=1"
     }
   ],
-  "updated_at": "2026-12-14 05:37:20"
+  "updated_at": "2026-12-15 12:05:27"
 }
