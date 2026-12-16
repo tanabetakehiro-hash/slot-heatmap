@@ -2,7 +2,6 @@
   "unit_no": "0809",
   "model_name_latest": "Ｌミリオンゴッド神々の軌跡",
   "dates": [
-    "2026-10-17",
     "2026-10-18",
     "2026-10-19",
     "2026-10-20",
@@ -61,21 +60,10 @@
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
   "series": [
-    {
-      "date": "2026-10-17",
-      "unit_no": "0809",
-      "model_name": null,
-      "max_payout": null,
-      "diff_medals": null,
-      "bb": null,
-      "rb": null,
-      "total_start": null,
-      "detail_url": null,
-      "source_url": null
-    },
     {
       "date": "2026-10-18",
       "unit_no": "0809",
@@ -783,7 +771,19 @@
       "total_start": 0,
       "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120358&n=0809",
       "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120358&d=1"
+    },
+    {
+      "date": "2026-12-17",
+      "unit_no": "0809",
+      "model_name": "Ｌミリオンゴッド神々の軌跡",
+      "max_payout": 4795,
+      "diff_medals": null,
+      "bb": 31,
+      "rb": 0,
+      "total_start": 0,
+      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120358&n=0809",
+      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120358&d=1"
     }
   ],
-  "updated_at": "2026-12-16 07:41:28"
+  "updated_at": "2026-12-16 22:45:54"
 }

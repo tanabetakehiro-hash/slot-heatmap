@@ -2,7 +2,6 @@
   "unit_no": "1014",
   "model_name_latest": "沖ドキ！ＧＯＬＤ－３０",
   "dates": [
-    "2026-10-17",
     "2026-10-18",
     "2026-10-19",
     "2026-10-20",
@@ -61,21 +60,10 @@
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
   "series": [
-    {
-      "date": "2026-10-17",
-      "unit_no": "1014",
-      "model_name": "沖ドキ！ＧＯＬＤ－３０",
-      "max_payout": 2739,
-      "diff_medals": null,
-      "bb": 14,
-      "rb": 1,
-      "total_start": 0,
-      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120110&n=1014",
-      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120110&d=1"
-    },
     {
       "date": "2026-10-18",
       "unit_no": "1014",
@@ -783,7 +771,19 @@
       "total_start": 0,
       "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120110&n=1014",
       "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120110&d=1"
+    },
+    {
+      "date": "2026-12-17",
+      "unit_no": "1014",
+      "model_name": "沖ドキ！ＧＯＬＤ－３０",
+      "max_payout": 3905,
+      "diff_medals": null,
+      "bb": 30,
+      "rb": 17,
+      "total_start": 0,
+      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120110&n=1014",
+      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120110&d=1"
     }
   ],
-  "updated_at": "2026-12-16 07:41:28"
+  "updated_at": "2026-12-16 22:45:54"
 }
