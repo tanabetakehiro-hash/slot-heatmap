@@ -2,7 +2,6 @@
   "unit_no": "0955",
   "model_name_latest": "Ｌ南国育ちＳＰＥＣＩＡＬ",
   "dates": [
-    "2026-10-23",
     "2026-10-24",
     "2026-10-25",
     "2026-10-26",
@@ -61,21 +60,10 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ],
   "series": [
-    {
-      "date": "2026-10-23",
-      "unit_no": "0955",
-      "model_name": "Ｌ南国育ちＳＰＥＣＩＡＬ－Ｖ",
-      "max_payout": 1083,
-      "diff_medals": null,
-      "bb": 8,
-      "rb": 4,
-      "total_start": 0,
-      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120378&n=0955",
-      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120378&d=1"
-    },
     {
       "date": "2026-10-24",
       "unit_no": "0955",
@@ -783,7 +771,19 @@
       "total_start": 0,
       "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120378&n=0955",
       "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120378&d=1"
+    },
+    {
+      "date": "2026-12-23",
+      "unit_no": "0955",
+      "model_name": "Ｌ南国育ちＳＰＥＣＩＡＬ",
+      "max_payout": 216,
+      "diff_medals": null,
+      "bb": 1,
+      "rb": 0,
+      "total_start": 0,
+      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120378&n=0955",
+      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120378&d=1"
     }
   ],
-  "updated_at": "2026-12-21 22:44:28"
+  "updated_at": "2026-12-22 21:09:12"
 }
