@@ -2,7 +2,6 @@
   "unit_no": "0837",
   "model_name_latest": "NEW Ｌバジリスク甲賀忍法帖ＩＶ",
   "dates": [
-    "2026-10-26",
     "2026-10-27",
     "2026-10-28",
     "2026-10-29",
@@ -61,21 +60,10 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
   ],
   "series": [
-    {
-      "date": "2026-10-26",
-      "unit_no": "0837",
-      "model_name": "Ｌからくりサーカス２－Ｖ",
-      "max_payout": 3,
-      "diff_medals": null,
-      "bb": 0,
-      "rb": 1,
-      "total_start": 0,
-      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120372&n=0837",
-      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120372&d=1"
-    },
     {
       "date": "2026-10-27",
       "unit_no": "0837",
@@ -783,7 +771,19 @@
       "total_start": 0,
       "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120417&n=0837",
       "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120417&d=1"
+    },
+    {
+      "date": "2026-12-26",
+      "unit_no": "0837",
+      "model_name": "NEW Ｌバジリスク甲賀忍法帖ＩＶ",
+      "max_payout": 844,
+      "diff_medals": null,
+      "bb": 0,
+      "rb": 16,
+      "total_start": 0,
+      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120417&n=0837",
+      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120417&d=1"
     }
   ],
-  "updated_at": "2026-12-24 20:38:20"
+  "updated_at": "2026-12-25 20:29:56"
 }
