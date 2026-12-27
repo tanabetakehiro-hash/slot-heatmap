@@ -2,7 +2,6 @@
   "unit_no": "0901",
   "model_name_latest": "Ｌモンスターハンター：サンブレイク",
   "dates": [
-    "2026-10-28",
     "2026-10-29",
     "2026-10-30",
     "2026-10-31",
@@ -61,21 +60,10 @@
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
   ],
   "series": [
-    {
-      "date": "2026-10-28",
-      "unit_no": "0901",
-      "model_name": "NEW Ｌモンスターハンター：サンブレイク－⑤",
-      "max_payout": 1998,
-      "diff_medals": null,
-      "bb": 22,
-      "rb": 0,
-      "total_start": 0,
-      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120399&n=0901",
-      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120399&d=1"
-    },
     {
       "date": "2026-10-29",
       "unit_no": "0901",
@@ -783,7 +771,19 @@
       "total_start": 0,
       "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120399&n=0901",
       "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120399&d=1"
+    },
+    {
+      "date": "2026-12-28",
+      "unit_no": "0901",
+      "model_name": "Ｌモンスターハンター：サンブレイク",
+      "max_payout": 6928,
+      "diff_medals": null,
+      "bb": 51,
+      "rb": 0,
+      "total_start": 0,
+      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120399&n=0901",
+      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120399&d=1"
     }
   ],
-  "updated_at": "2026-12-26 19:28:53"
+  "updated_at": "2026-12-27 19:27:49"
 }
