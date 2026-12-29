@@ -2,7 +2,6 @@
   "unit_no": "0317",
   "model_name_latest": "Ｌうみねこのなく頃に２",
   "dates": [
-    "2026-10-29",
     "2026-10-30",
     "2026-10-31",
     "2026-11-01",
@@ -61,21 +60,10 @@
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "series": [
-    {
-      "date": "2026-10-29",
-      "unit_no": "0317",
-      "model_name": "Ｌアニマルスロットドッチ－Ｖ",
-      "max_payout": 1154,
-      "diff_medals": null,
-      "bb": 8,
-      "rb": 1,
-      "total_start": 0,
-      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120362&n=0317",
-      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120362&d=1"
-    },
     {
       "date": "2026-10-30",
       "unit_no": "0317",
@@ -783,7 +771,19 @@
       "total_start": 0,
       "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120348&n=0317",
       "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120348&d=1"
+    },
+    {
+      "date": "2026-12-29",
+      "unit_no": "0317",
+      "model_name": "Ｌうみねこのなく頃に２",
+      "max_payout": 3420,
+      "diff_medals": null,
+      "bb": 21,
+      "rb": 21,
+      "total_start": 0,
+      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120348&n=0317",
+      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120348&d=1"
     }
   ],
-  "updated_at": "2026-12-27 19:27:48"
+  "updated_at": "2026-12-29 00:30:57"
 }
