@@ -2,7 +2,6 @@
   "unit_no": "0836",
   "model_name_latest": "NEW Ｌバジリスク甲賀忍法帖ＩＶ",
   "dates": [
-    "2026-11-03",
     "2026-11-04",
     "2026-11-05",
     "2026-11-06",
@@ -61,21 +60,10 @@
     "2026-12-30",
     "2026-12-31",
     "2027-01-01",
-    "2027-01-02"
+    "2027-01-02",
+    "2027-01-03"
   ],
   "series": [
-    {
-      "date": "2026-11-03",
-      "unit_no": "0836",
-      "model_name": "Ｌ革命機ヴァルヴレイヴ",
-      "max_payout": 27,
-      "diff_medals": null,
-      "bb": 0,
-      "rb": 0,
-      "total_start": 0,
-      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120103&n=0836",
-      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120103&d=1"
-    },
     {
       "date": "2026-11-04",
       "unit_no": "0836",
@@ -783,7 +771,19 @@
       "total_start": 0,
       "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120417&n=0836",
       "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120417&d=1"
+    },
+    {
+      "date": "2027-01-03",
+      "unit_no": "0836",
+      "model_name": "NEW Ｌバジリスク甲賀忍法帖ＩＶ",
+      "max_payout": 2407,
+      "diff_medals": null,
+      "bb": 0,
+      "rb": 16,
+      "total_start": 0,
+      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120417&n=0836",
+      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120417&d=1"
     }
   ],
-  "updated_at": "2027-01-01 21:54:35"
+  "updated_at": "2027-01-02 19:59:11"
 }

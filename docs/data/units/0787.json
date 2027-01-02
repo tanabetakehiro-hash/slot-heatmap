@@ -2,7 +2,6 @@
   "unit_no": "0787",
   "model_name_latest": "マイジャグラーＶＩ",
   "dates": [
-    "2026-11-03",
     "2026-11-04",
     "2026-11-05",
     "2026-11-06",
@@ -61,21 +60,10 @@
     "2026-12-30",
     "2026-12-31",
     "2027-01-01",
-    "2027-01-02"
+    "2027-01-02",
+    "2027-01-03"
   ],
   "series": [
-    {
-      "date": "2026-11-03",
-      "unit_no": "0787",
-      "model_name": "Ｓファンキージャグラー２ＫＴ",
-      "max_payout": 3739,
-      "diff_medals": null,
-      "bb": 36,
-      "rb": 32,
-      "total_start": 0,
-      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99119996&n=0787",
-      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99119996&d=1"
-    },
     {
       "date": "2026-11-04",
       "unit_no": "0787",
@@ -783,7 +771,19 @@
       "total_start": 0,
       "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120389&n=0787",
       "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120389&d=1"
+    },
+    {
+      "date": "2027-01-03",
+      "unit_no": "0787",
+      "model_name": "マイジャグラーＶＩ",
+      "max_payout": 1049,
+      "diff_medals": null,
+      "bb": 20,
+      "rb": 8,
+      "total_start": 0,
+      "detail_url": "https://reitoweb.com/b_moba/doc/machine.php?h=2&t=29&m=99120389&n=0787",
+      "source_url": "https://reitoweb.com/b_moba/doc/data.php?h=2&t=29&m=99120389&d=1"
     }
   ],
-  "updated_at": "2027-01-01 21:54:35"
+  "updated_at": "2027-01-02 19:59:11"
 }

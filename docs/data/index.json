@@ -283,13 +283,14 @@
     "2026-12-30",
     "2026-12-31",
     "2027-01-01",
-    "2027-01-02"
+    "2027-01-02",
+    "2027-01-03"
   ],
-  "latest_date": "2027-01-02",
+  "latest_date": "2027-01-03",
   "daily_path_format": "data/daily/{date}.json",
   "history_path": "data/history.json",
   "prediction_path": "data/prediction_next.json",
   "units_path_format": "data/units/{unit}.json",
   "units_index_path": "data/units_index.json",
-  "updated_at": "2027-01-01 21:54:35"
+  "updated_at": "2027-01-02 19:59:11"
 }
